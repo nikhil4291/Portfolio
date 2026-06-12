@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Home — Nikhil Kumar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ── HERO ── */
+.hero {
+  min-height: 82vh;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 48px;
+  align-items: center;
+  padding-top: 40px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.hero-badge::before { content: '●'; color: var(--gold); animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+.hero-name {
+  color: var(--white);
+  margin-bottom: 16px;
+}
+.hero-name span { color: var(--gold); }
+.hero-sub {
+  font-size: 18px;
+  color: var(--lavender);
+  margin-bottom: 8px;
+  font-weight: 300;
+}
+.hero-loc {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* ── Photo card ── */
+.hero-photo-wrap {
+  display: flex;
+  justify-content: center;
+}
+.hero-photo-card {
+  position: relative;
+  width: 300px;
+}
+.hero-photo-bg {
+  width: 300px;
+  height: 340px;
+  background: linear-gradient(135deg, var(--bg3), var(--border));
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-size: 90px;
+  font-weight: 800;
+  color: var(--gold);
+  opacity: .15;
+}
+.hero-photo-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.monogram {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, var(--border), var(--bg3));
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.cert-badge {
+  background: var(--bg2);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--gold);
+  font-family: var(--font-mono);
+  letter-spacing: 1px;
+}
+
+/* ── Executive Edge cards ── */
+.edge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+.edge-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  transition: border-color .2s, transform .2s;
+}
+.edge-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.edge-icon { font-size: 28px; margin-bottom: 12px; }
+.edge-card h3 { font-size: 14px; margin-bottom: 8px; color: var(--gold); }
+.edge-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+@media(max-width:900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-photo-wrap { display: none; }
+  .edge-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media(max-width:600px) {
+  .edge-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+  </div>
+</div>
+
+<nav>
+  <a class="nav-logo" href="index.html">Nikhil.</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="workx.html">WorkX</a></li>
+    <li><a href="mailto:nk4feb@gmail.com" class="cta">Contact ↗</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge">Data Science &amp; AI Leader</div>
+      <h1 class="hero-name">Nikhil<br><span>Kumar.</span></h1>
+      <p class="hero-sub">Manager – Data Science · Visualization · Platform</p>
+      <p class="hero-loc">Zscaler · VMware · 13+ Years · South Africa Work Visa Holder</p>
+      <div class="hero-btns">
+        <a href="impact.html" class="btn btn-gold">View My Impact ↗</a>
+        <a href="workx.html" class="btn btn-outline">WorkX</a>
+        <a href="mailto:nk4feb@gmail.com" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <div class="stats-row" style="margin-top:40px;">
+        <div class="stat-pill">
+          <span class="num">78%</span>
+          <div class="label">Ticket Reduction</div>
+        </div>
+        <div class="stat-pill">
+          <span class="num">$250K</span>
+          <div class="label">Cost Savings</div>
+        </div>
+        <div class="stat-pill">
+          <span class="num">13+</span>
+          <div class="label">Years Exp</div>
+        </div>
+        <div class="stat-pill">
+          <span class="num">34%</span>
+          <div class="label">Pipeline Growth</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-card">
+        <div class="hero-photo-bg">NK</div>
+        <div class="hero-photo-overlay">
+          <div class="monogram">NK</div>
+          <div style="text-align:center;">
+            <div style="font-family:var(--font-head);font-size:18px;font-weight:700;color:var(--white);">Nikhil Kumar</div>
+            <div style="font-size:12px;color:var(--lavender);margin-top:4px;">Data Science &amp; AI</div>
+          </div>
+          <div class="cert-badge">IBM CERTIFIED<br>AI PRODUCT MANAGER</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- EXECUTIVE EDGE -->
+  <div class="eyebrow">What I Bring</div>
+  <h2>EXECUTIVE EDGE</h2>
+  <p style="color:var(--muted);margin-top:8px;max-width:600px;">Proven capabilities that drive data-driven transformation and measurable business outcomes.</p>
+
+  <div class="edge-grid">
+    <div class="edge-card">
+      <div class="edge-icon">🤖</div>
+      <h3>Gen AI &amp; Automation</h3>
+      <p>Deployed GPT-powered chatbots and RAG pipelines. Reduced ticket intake by 78% and HR bandwidth by 63% across 4,000+ Tableau users at Zscaler.</p>
+    </div>
+    <div class="edge-card">
+      <div class="edge-icon">📊</div>
+      <h3>Data Visualization</h3>
+      <p>End-to-end BI solutions in Tableau, Power BI, and Looker Studio. Enabling self-serve analytics for 750+ marketers and executive stakeholders.</p>
+    </div>
+    <div class="edge-card">
+      <div class="edge-icon">🎯</div>
+      <h3>Marketing Science</h3>
+      <p>Architected ABM strategy shift achieving 34% pipeline growth in 6 months. Deep expertise in Marketo, Eloqua, HubSpot, and Pardot ecosystems.</p>
+    </div>
+    <div class="edge-card">
+      <div class="edge-icon">🏗️</div>
+      <h3>Data Platform Engineering</h3>
+      <p>Built robust data supply chains on Snowflake, Azure, BigQuery, and Redshift. Pioneered accounts-centric CXO data architecture at VMware.</p>
+    </div>
+    <div class="edge-card">
+      <div class="edge-icon">💡</div>
+      <h3>NLP &amp; ML Analytics</h3>
+      <p>Designed sentiment analysis models reducing negative reviews by 36% and delivering $250K in annual vendor savings at J.C. Penney.</p>
+    </div>
+    <div class="edge-card">
+      <div class="edge-icon">⚙️</div>
+      <h3>Process Transformation</h3>
+      <p>S2P compliance lifted from 22% to 61% in 3 months. Automated Source-to-Pay and Contract Analysis pipelines from scratch.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Nikhil Kumar © 2026 · Data Science &amp; AI Leader · South Africa Work Visa Holder</p>
+  <p style="margin-top:8px;">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="impact.html">Impact</a>
+    <a href="awards.html">Awards</a>
+    <a href="projects.html">Projects</a>
+    <a href="tools.html">Tools</a>
+    <a href="resume.html">Resume</a>
+    <a href="workx.html">WorkX</a>
+    <a href="mailto:nk4feb@gmail.com">Contact</a>
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Projects — Nikhil Kumar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proj-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 28px;
+  transition: border-color .2s;
+}
+.proj-card:hover { border-color: var(--gold); }
+.proj-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.proj-meta-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.proj-type { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; color: var(--gold); border: 1px solid var(--gold); padding: 3px 8px; border-radius: 4px; }
+.proj-company { font-family: var(--font-mono); font-size: 10px; color: var(--lavender); }
+.proj-title { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+.proj-overview { font-size: 14px; color: var(--muted); line-height: 1.75; margin: 14px 0; }
+.proj-stats { display: flex; gap: 20px; flex-wrap: wrap; margin: 18px 0; }
+.ps { text-align: center; }
+.ps-n { font-family: var(--font-head); font-size: 26px; font-weight: 800; color: var(--gold); }
+.ps-l { font-size: 10px; color: var(--lavender); font-family: var(--font-mono); }
+.proj-year { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="ticker-wrap"><div class="ticker-track">
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+</div></div>
+
+<nav>
+  <a class="nav-logo" href="index.html">Nikhil.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="workx.html">WorkX</a></li>
+    <li><a href="mailto:nk4feb@gmail.com" class="cta">Contact ↗</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="eyebrow">Work That Matters</div>
+  <h2>PROJECTS &amp; CASE STUDIES</h2>
+  <p style="color:var(--muted);margin-top:8px;max-width:660px;">Strategic initiatives, data transformations, and AI deployments that created measurable business impact across Zscaler, VMware, and J.C. Penney.</p>
+
+  <div style="margin-top:40px;">
+
+    <!-- Project 1 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Gen AI · Platform Automation</span>
+            <span class="proj-company">Zscaler</span>
+          </div>
+          <div class="proj-title">End-to-End Platform Automation &amp; Gen AI Chatbot</div>
+        </div>
+        <div class="proj-year">2024</div>
+      </div>
+      <div class="proj-overview">Automated platform support and resource management for 4,000+ Tableau users using a proprietary GPT-powered conversational chatbot built with RAG and LangChain. Simultaneously deployed a License Monitoring App to recover underutilised software spend.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">78%</div><div class="ps-l">Ticket Reduction</div></div>
+        <div class="ps"><div class="ps-n">63%</div><div class="ps-l">HR BW Saved</div></div>
+        <div class="ps"><div class="ps-n">$25K</div><div class="ps-l">Monthly Recovery</div></div>
+      </div>
+      <div class="tags"><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">GPT API</span><span class="tag">Python</span><span class="tag">Tableau</span></div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Analytics Transformation · S2P</span>
+            <span class="proj-company">Zscaler</span>
+          </div>
+          <div class="proj-title">Source-to-Pay (S2P) Analytics Transformation</div>
+        </div>
+        <div class="proj-year">2024–25</div>
+      </div>
+      <div class="proj-overview">Implemented an advanced S2P analytics framework using AI and automation to enhance procurement visibility, governance, and operational efficiency. Built real-time dashboards and automated reporting cycles from scratch.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">22→61%</div><div class="ps-l">Compliance</div></div>
+        <div class="ps"><div class="ps-n">50%</div><div class="ps-l">Faster Reporting</div></div>
+        <div class="ps"><div class="ps-n">3 mo</div><div class="ps-l">Turnaround</div></div>
+      </div>
+      <div class="tags"><span class="tag">Snowflake</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Informatica</span></div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">ABM Strategy · Marketing Science</span>
+            <span class="proj-company">VMware</span>
+          </div>
+          <div class="proj-title">Account ADS — ABM Marketing Transformation</div>
+        </div>
+        <div class="proj-year">2023</div>
+      </div>
+      <div class="proj-overview">Revolutionised VMware's marketing approach by transitioning from Lead Demand Generation to Account-Based Marketing (ABM). Executed RFM analysis for customer segmentation in Python and rebuilt contacts data accuracy from the ground up.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">34%</div><div class="ps-l">Pipeline Growth</div></div>
+        <div class="ps"><div class="ps-n">43%</div><div class="ps-l">Data Accuracy</div></div>
+        <div class="ps"><div class="ps-n">6 mo</div><div class="ps-l">Achieved</div></div>
+      </div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Informatica</span><span class="tag">Spark</span><span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">RFM</span></div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Data Architecture · CXO</span>
+            <span class="proj-company">VMware</span>
+          </div>
+          <div class="proj-title">CXO Data Integrity Enhancement &amp; Architecture</div>
+        </div>
+        <div class="proj-year">FY23 · Innovator Award</div>
+      </div>
+      <div class="proj-overview">Addressed inaccurate C-level data captured through traditional methods, leading to false positives in CXO Persona events. Deployed new operating model with Informatica automation, accounts-centric architecture, and 'Account Score' classification. Won the FY23 Innovator Award.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">30%</div><div class="ps-l">Faster Insights</div></div>
+        <div class="ps"><div class="ps-n">↓</div><div class="ps-l">False Positives</div></div>
+        <div class="ps"><div class="ps-n">🏆</div><div class="ps-l">Innovator Award</div></div>
+      </div>
+      <div class="tags"><span class="tag">Informatica</span><span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">Data Architecture</span></div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">NLP Analytics · E-commerce</span>
+            <span class="proj-company">J.C. Penney</span>
+          </div>
+          <div class="proj-title">Enhanced Digital Performance Optimization via NLP</div>
+        </div>
+        <div class="proj-year">2020</div>
+      </div>
+      <div class="proj-overview">Revamped JC Penney's digital performance assessment by building a robust NLP model for sentiment analysis on third-party ecommerce data. Extended the model to categorise negative sentiments into actionable issue buckets, empowering vertical managers for direct resolution.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">36%</div><div class="ps-l">Fewer Neg. Reviews</div></div>
+        <div class="ps"><div class="ps-n">$250K</div><div class="ps-l">Annual Savings</div></div>
+        <div class="ps"><div class="ps-n">3 mo</div><div class="ps-l">Achieved</div></div>
+      </div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">AWS Redshift</span></div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">KPI &amp; Scorecard · BI</span>
+            <span class="proj-company">Allegis / VMware</span>
+          </div>
+          <div class="proj-title">Integrated KPI Alignment &amp; Performance Scorecard</div>
+        </div>
+        <div class="proj-year">2022</div>
+      </div>
+      <div class="proj-overview">Delivered a comprehensive performance scorecard for FY2023 to a new leadership team by synthesising historical data across Salesforce, Marketo, and Allocadia. Enabled 750+ marketers with self-service analytics via agile prototyping — contributing to 40% QoQ growth.</div>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">750+</div><div class="ps-l">Marketers Enabled</div></div>
+        <div class="ps"><div class="ps-n">40%</div><div class="ps-l">QoQ Growth</div></div>
+        <div class="ps"><div class="ps-n">25%</div><div class="ps-l">Dev Speed Gain</div></div>
+      </div>
+      <div class="tags"><span class="tag">Tableau</span><span class="tag">Salesforce</span><span class="tag">Marketo</span><span class="tag">Allocadia</span><span class="tag">SQL</span></div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>Nikhil Kumar © 2026 · Data Science &amp; AI Leader</p>
+  <p style="margin-top:8px;">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="impact.html">Impact</a>
+    <a href="awards.html">Awards</a><a href="projects.html">Projects</a><a href="tools.html">Tools</a>
+    <a href="resume.html">Resume</a><a href="workx.html">WorkX</a><a href="mailto:nk4feb@gmail.com">Contact</a>
+  </p>
+</footer>
+</body>
+</html>

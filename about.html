@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>About — Nikhil Kumar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.about-grid { display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: start; }
+.monogram-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px 28px;
+  text-align: center;
+  position: sticky;
+  top: 90px;
+}
+.mono-circle {
+  width: 110px; height: 110px;
+  background: linear-gradient(135deg, var(--border), var(--bg3));
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head);
+  font-size: 38px; font-weight: 800; color: var(--gold);
+  margin: 0 auto 16px;
+}
+.info-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.info-row:last-child { border-bottom: none; }
+.info-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; color: var(--muted); }
+.info-val { font-size: 13px; color: var(--white); font-weight: 500; }
+.timeline { margin-top: 20px; }
+.tl-item { display: flex; gap: 20px; padding-bottom: 28px; position: relative; }
+.tl-item:not(:last-child)::after { content:''; position:absolute; left:15px; top:32px; bottom:0; width:1px; background:var(--border); }
+.tl-dot { width: 32px; height: 32px; border-radius: 50%; background: var(--bg3); border: 2px solid var(--gold); display:flex;align-items:center;justify-content:center; flex-shrink:0; font-size:12px; }
+.tl-content { flex: 1; }
+.tl-date { font-family: var(--font-mono); font-size: 11px; color: var(--gold); margin-bottom: 4px; }
+.tl-role { font-weight: 600; color: var(--white); font-size: 15px; }
+.tl-company { color: var(--lavender); font-size: 13px; margin-bottom: 8px; }
+.tl-bullets { list-style: none; }
+.tl-bullets li { font-size: 13px; color: var(--muted); padding: 3px 0; padding-left: 14px; position: relative; }
+.tl-bullets li::before { content: '→'; position:absolute; left:0; color:var(--gold); }
+@media(max-width:800px) { .about-grid{grid-template-columns:1fr;} .monogram-card{position:static;} }
+</style>
+</head>
+<body>
+
+<div class="ticker-wrap"><div class="ticker-track">
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+</div></div>
+
+<nav>
+  <a class="nav-logo" href="index.html">Nikhil.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="workx.html">WorkX</a></li>
+    <li><a href="mailto:nk4feb@gmail.com" class="cta">Contact ↗</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="eyebrow">Executive Profile</div>
+  <h2 style="margin-bottom:40px;">ABOUT NIKHIL</h2>
+
+  <div class="about-grid">
+    <div>
+      <!-- Summary -->
+      <div class="card" style="margin-bottom:28px;">
+        <h3 style="color:var(--gold);margin-bottom:12px;">Who I Am</h3>
+        <p style="color:var(--muted);line-height:1.8;">Results-oriented Data Science & AI leader with 13+ years transforming fragmented data into automated, revenue-generating intelligence. I bridge deep technical execution — Gen AI, Python, Snowflake, LangChain — with business strategy across Marketing, Finance, and IT. Recognised for pioneering CXO data architecture at VMware and deploying production Gen AI systems at Zscaler. Open to senior Data/AI leadership roles where data is a strategic differentiator.</p>
+      </div>
+
+      <!-- Timeline -->
+      <div class="eyebrow" style="margin-top:36px;">Career Timeline</div>
+      <h3 style="color:var(--white);margin-bottom:24px;font-size:20px;">Professional Journey</h3>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-dot">🚀</div>
+          <div class="tl-content">
+            <div class="tl-date">07/2024 → Present</div>
+            <div class="tl-role">Manager – Data Science, Visualization &amp; Platform</div>
+            <div class="tl-company">Zscaler</div>
+            <ul class="tl-bullets">
+              <li>Drove 78% reduction in support tickets via proprietary Gen AI chatbot for 4,000+ Tableau users</li>
+              <li>Deployed License Monitoring App recovering $25K &amp; 17% underutilised licences monthly</li>
+              <li>Directed end-to-end S2P and Contracts Analysis automation</li>
+            </ul>
+            <div class="tags"><span class="tag">Gen AI</span><span class="tag">LangChain</span><span class="tag">Tableau</span><span class="tag">Snowflake</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">💡</div>
+          <div class="tl-content">
+            <div class="tl-date">08/2022 → 05/2024</div>
+            <div class="tl-role">Manager – Marketing Data Foundation &amp; Governance</div>
+            <div class="tl-company">VMware</div>
+            <ul class="tl-bullets">
+              <li>Pioneered CXO data architecture — won FY23 Innovator Award</li>
+              <li>Orchestrated ABM shift achieving 34% pipeline growth in 6 months</li>
+              <li>Reduced CXO insight cycle time by 30% via new operating model</li>
+            </ul>
+            <div class="tags"><span class="tag">ABM</span><span class="tag">Informatica</span><span class="tag">SQL</span><span class="tag">Marketo</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">📋</div>
+          <div class="tl-content">
+            <div class="tl-date">08/2021 → 08/2022</div>
+            <div class="tl-role">Business Consultant – Strategy &amp; Operations</div>
+            <div class="tl-company">Allegis Group (Client: VMware)</div>
+            <ul class="tl-bullets">
+              <li>Spearheaded S&O Intake Process Program with self-service data governance</li>
+              <li>Accelerated development 25% via agile prototyping — enabled 750+ marketers</li>
+            </ul>
+            <div class="tags"><span class="tag">Tableau</span><span class="tag">Salesforce</span><span class="tag">Allocadia</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">🔬</div>
+          <div class="tl-content">
+            <div class="tl-date">05/2019 → 07/2021</div>
+            <div class="tl-role">Lead Analyst – Digital Center of Excellence</div>
+            <div class="tl-company">J.C. Penney</div>
+            <ul class="tl-bullets">
+              <li>Built NLP sentiment model → 36% fewer negative reviews in 3 months</li>
+              <li>Achieved $250K/year in platform savings via integrated analytics overhaul</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Power BI</span><span class="tag">AWS Redshift</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">⚙️</div>
+          <div class="tl-content">
+            <div class="tl-date">08/2017 → 05/2019</div>
+            <div class="tl-role">Senior Business Analyst</div>
+            <div class="tl-company">HCL Technologies (Client: VMware)</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">📌</div>
+          <div class="tl-content">
+            <div class="tl-date">08/2014 → 08/2017</div>
+            <div class="tl-role">Business Analyst</div>
+            <div class="tl-company">Brillio Technologies (Client: Dell)</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">🏁</div>
+          <div class="tl-content">
+            <div class="tl-date">05/2012 → 05/2014</div>
+            <div class="tl-role">Software Engineer</div>
+            <div class="tl-company">Cyber Tech Technologies</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Sidebar card -->
+    <div class="monogram-card">
+      <div class="mono-circle">NK</div>
+      <div style="font-family:var(--font-head);font-size:20px;font-weight:700;margin-bottom:4px;">Nikhil Kumar</div>
+      <div style="font-size:12px;color:var(--lavender);margin-bottom:24px;">Data Science &amp; AI Leader</div>
+
+      <div class="info-row"><span class="info-label">EXPERIENCE</span><span class="info-val">13+ Years</span></div>
+      <div class="info-row"><span class="info-label">CURRENT</span><span class="info-val">Zscaler</span></div>
+      <div class="info-row"><span class="info-label">EMAIL</span><span class="info-val" style="font-size:11px;">nk4feb@gmail.com</span></div>
+      <div class="info-row"><span class="info-label">VISA</span><span class="info-val" style="font-size:11px;">SA Work Visa</span></div>
+      <div class="info-row"><span class="info-label">CERT</span><span class="info-val" style="font-size:11px;">IBM AI PM</span></div>
+
+      <div style="margin-top:20px;background:var(--bg2);border:1px solid var(--gold);border-radius:8px;padding:12px;font-family:var(--font-mono);font-size:10px;color:var(--gold);letter-spacing:1px;text-align:center;">
+        FY23 INNOVATOR AWARD<br>
+        <span style="color:var(--lavender);font-size:9px;">VMware · CXO Data Mapping</span>
+      </div>
+
+      <div style="margin-top:16px;">
+        <div class="eyebrow" style="text-align:left;margin-bottom:10px;">Education</div>
+        <div style="font-size:12px;color:var(--muted);line-height:1.7;">
+          PG Diploma · Business Analytics &amp; BI<br>
+          <span style="color:var(--lavender);">Great Lakes</span><br><br>
+          B.Tech · UPTU<br>
+          <span style="color:var(--lavender);">JSS Academy of Technical Education</span>
+        </div>
+      </div>
+
+      <a href="resume.html" class="btn btn-gold" style="width:100%;margin-top:20px;justify-content:center;">View Resume</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Nikhil Kumar © 2026 · Data Science &amp; AI Leader</p>
+  <p style="margin-top:8px;">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="impact.html">Impact</a>
+    <a href="awards.html">Awards</a><a href="projects.html">Projects</a><a href="tools.html">Tools</a>
+    <a href="resume.html">Resume</a><a href="workx.html">WorkX</a><a href="mailto:nk4feb@gmail.com">Contact</a>
+  </p>
+</footer>
+</body>
+</html>

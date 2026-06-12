@@ -1,0 +1,223 @@
+/* ── Reset & Base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #0D0618;
+  --bg2:       #150D27;
+  --bg3:       #1E1240;
+  --card:      #1A0F35;
+  --border:    #2D1B5E;
+  --gold:      #D4AF37;
+  --gold2:     #F0D060;
+  --lavender:  #C8B4F0;
+  --purple:    #7C4DFF;
+  --white:     #F5F0FF;
+  --muted:     #8A7AAA;
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* ── Google Fonts ─────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ── Ticker ───────────────────────────────────────────────── */
+.ticker-wrap {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 10px 0;
+}
+.ticker-track {
+  display: inline-flex;
+  gap: 40px;
+  animation: ticker 28s linear infinite;
+}
+.ticker-track span {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--gold);
+  opacity: .75;
+}
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ── Nav ──────────────────────────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(13,6,24,.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+  transition: all .2s;
+  font-weight: 500;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--white);
+  background: var(--border);
+}
+.nav-links a.cta {
+  color: var(--bg);
+  background: var(--gold);
+  font-weight: 600;
+}
+.nav-links a.cta:hover { background: var(--gold2); }
+
+/* ── Page wrapper ─────────────────────────────────────────── */
+.page { max-width: 1060px; margin: 0 auto; padding: 60px 32px 100px; }
+
+/* ── Eyebrow + Section heading ────────────────────────────── */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+h1, h2 {
+  font-family: var(--font-head);
+  font-weight: 800;
+  line-height: 1.1;
+}
+h1 { font-size: clamp(42px, 7vw, 72px); }
+h2 { font-size: clamp(28px, 4vw, 44px); color: var(--white); }
+h3 { font-family: var(--font-head); font-weight: 700; font-size: 18px; color: var(--white); }
+
+/* ── Gold rule ────────────────────────────────────────────── */
+.rule { height: 1px; background: linear-gradient(90deg, var(--gold), transparent); margin: 48px 0; }
+
+/* ── Stat pills ───────────────────────────────────────────── */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 40px 0;
+}
+.stat-pill {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+}
+.stat-pill .num {
+  font-family: var(--font-head);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--gold);
+  display: block;
+}
+.stat-pill .label {
+  font-size: 11px;
+  color: var(--lavender);
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  letter-spacing: 1px;
+}
+
+/* ── Cards ────────────────────────────────────────────────── */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+}
+.card:hover { border-color: var(--gold); transition: border-color .2s; }
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .2s;
+  cursor: pointer;
+  border: none;
+}
+.btn-gold { background: var(--gold); color: #0D0618; }
+.btn-gold:hover { background: var(--gold2); }
+.btn-outline { background: transparent; border: 1px solid var(--border); color: var(--white); }
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── Tags ─────────────────────────────────────────────────── */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tag {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--lavender);
+}
+
+/* ── Footer ───────────────────────────────────────────────── */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 40px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+footer a { color: var(--muted); text-decoration: none; margin: 0 12px; }
+footer a:hover { color: var(--gold); }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media(max-width:768px) {
+  nav { padding: 12px 20px; }
+  .nav-links { gap: 4px; }
+  .nav-links a { padding: 4px 8px; font-size: 12px; }
+  .page { padding: 40px 20px 80px; }
+  .stats-row { grid-template-columns: repeat(2,1fr); }
+}
+@media(max-width:480px) {
+  .nav-links { display: none; }
+  h1 { font-size: 36px; }
+}

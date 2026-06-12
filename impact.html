@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Impact — Nikhil Kumar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.impact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+.impact-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.impact-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px; height: 100%;
+  background: var(--gold);
+}
+.impact-card:hover { border-color: var(--gold); }
+.impact-num {
+  font-family: var(--font-head);
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.impact-sub { font-size: 12px; color: var(--lavender); font-family: var(--font-mono); margin-bottom: 12px; }
+.impact-desc { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.impact-meta { font-family: var(--font-mono); font-size: 10px; color: var(--border); margin-top: 10px; letter-spacing: 1px; }
+
+.highlight-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin: 40px 0;
+}
+.h-pill {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 12px;
+  text-align: center;
+}
+.h-pill .n { font-family: var(--font-head); font-size: 24px; font-weight: 800; color: var(--gold); }
+.h-pill .l { font-size: 10px; color: var(--lavender); font-family: var(--font-mono); margin-top: 4px; }
+
+@media(max-width:700px) {
+  .impact-grid { grid-template-columns: 1fr; }
+  .highlight-row { grid-template-columns: repeat(3,1fr); }
+}
+</style>
+</head>
+<body>
+
+<div class="ticker-wrap"><div class="ticker-track">
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+    <span>📊 Tableau</span><span>🤖 Gen AI · RAG</span><span>❄️ Snowflake</span>
+    <span>☁️ Azure</span><span>🐍 Python</span><span>📈 Power BI</span>
+    <span>🔗 LangChain</span><span>🗄️ SQL</span><span>📧 Marketo</span>
+    <span>🔬 Looker Studio</span><span>💼 Salesforce Pardot</span><span>🔀 HubSpot</span>
+</div></div>
+
+<nav>
+  <a class="nav-logo" href="index.html">Nikhil.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="impact.html" class="active">Impact</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="workx.html">WorkX</a></li>
+    <li><a href="mailto:nk4feb@gmail.com" class="cta">Contact ↗</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="eyebrow">Measurable Results</div>
+  <h2>IMPACT BY NUMBERS</h2>
+  <p style="color:var(--muted);margin-top:8px;max-width:620px;">13+ years of converting data challenges into quantified business outcomes across Zscaler, VMware, and J.C. Penney.</p>
+
+  <div class="highlight-row">
+    <div class="h-pill"><div class="n">78%</div><div class="l">Ticket Reduction</div></div>
+    <div class="h-pill"><div class="n">63%</div><div class="l">HR Bandwidth Saved</div></div>
+    <div class="h-pill"><div class="n">$250K</div><div class="l">Annual Savings</div></div>
+    <div class="h-pill"><div class="n">34%</div><div class="l">Pipeline Growth</div></div>
+    <div class="h-pill"><div class="n">30%</div><div class="l">Faster Insights</div></div>
+  </div>
+
+  <div class="rule"></div>
+
+  <div class="impact-grid">
+
+    <div class="impact-card">
+      <div class="impact-num">78%</div>
+      <div class="impact-sub">TICKET INTAKE REDUCTION</div>
+      <div class="impact-desc">Developed and deployed a proprietary Gen AI (GPT-powered) conversational chatbot for 4,000+ Tableau users at Zscaler, slashing support ticket volume and minimising human resource bandwidth by 63%.</div>
+      <div class="impact-meta">ZSCALER · 2024</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">Gen AI</span><span class="tag">GPT</span><span class="tag">RAG</span><span class="tag">LangChain</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">$25K</div>
+      <div class="impact-sub">LICENCE COST RECOVERED / MONTH</div>
+      <div class="impact-desc">Deployed License Monitoring App that saved approximately $25K and recovered ~17% of underutilised licences on a monthly basis, delivering immediate and recurring ROI.</div>
+      <div class="impact-meta">ZSCALER · 2024</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Automation</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">34%</div>
+      <div class="impact-sub">MARKETING PIPELINE GROWTH</div>
+      <div class="impact-desc">Orchestrated a strategic shift from conventional Lead Demand Generation to Account-Based Marketing (ABM) at VMware, achieving 34% growth in marketing pipelines within just six months.</div>
+      <div class="impact-meta">VMWARE · 2023</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">ABM</span><span class="tag">Marketo</span><span class="tag">Python</span><span class="tag">Spark</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">30%</div>
+      <div class="impact-sub">REDUCTION IN INSIGHT CYCLE TIME</div>
+      <div class="impact-desc">Led implementation of a new operating model for CXO Data Integrity Enhancement, reducing false positives in CXO Persona events and cutting time required for insights and actions by 30%.</div>
+      <div class="impact-meta">VMWARE · FY23</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">SQL</span><span class="tag">Informatica</span><span class="tag">Tableau</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">$250K</div>
+      <div class="impact-sub">ANNUAL VENDOR COST SAVINGS</div>
+      <div class="impact-desc">Achieved $250K in vendor cost savings and a 36% reduction in negative customer reviews within 3 months through Enhanced Digital Performance Optimization using NLP Analytics at J.C. Penney.</div>
+      <div class="impact-meta">J.C. PENNEY · 2020</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">NLP</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">61%</div>
+      <div class="impact-sub">S2P COMPLIANCE (UP FROM 22%)</div>
+      <div class="impact-desc">Implemented an advanced S2P analytics framework using AI and automation at Zscaler. Increased compliance from 22% to 61% in three months, reduced reporting cycles by 50%, and improved spend visibility.</div>
+      <div class="impact-meta">ZSCALER · 2024-25</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">S2P</span><span class="tag">Snowflake</span><span class="tag">SQL</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">43%</div>
+      <div class="impact-sub">CONTACTS DATA ACCURACY IMPROVEMENT</div>
+      <div class="impact-desc">Executed RFM analysis for customer segmentation with Python as part of the ABM transformation project. Achieved 43% improvement in contacts data accuracy critical to campaign targeting.</div>
+      <div class="impact-meta">VMWARE · 2023</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">RFM</span><span class="tag">Python</span><span class="tag">Informatica</span></div>
+    </div>
+
+    <div class="impact-card">
+      <div class="impact-num">750+</div>
+      <div class="impact-sub">MARKETERS ENABLED SELF-SERVE</div>
+      <div class="impact-desc">Built a comprehensive performance scorecard for FY2023 and enabled 750+ marketers with self-service analytics, contributing to 40% QoQ growth for new leadership team at VMware/Allegis Group.</div>
+      <div class="impact-meta">ALLEGIS / VMWARE · 2022</div>
+      <div class="tags" style="margin-top:12px;"><span class="tag">Tableau</span><span class="tag">Salesforce</span><span class="tag">Allocadia</span></div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>Nikhil Kumar © 2026 · Data Science &amp; AI Leader</p>
+  <p style="margin-top:8px;">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="impact.html">Impact</a>
+    <a href="awards.html">Awards</a><a href="projects.html">Projects</a><a href="tools.html">Tools</a>
+    <a href="resume.html">Resume</a><a href="workx.html">WorkX</a><a href="mailto:nk4feb@gmail.com">Contact</a>
+  </p>
+</footer>
+</body>
+</html>
