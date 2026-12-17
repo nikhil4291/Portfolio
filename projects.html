@@ -63,6 +63,46 @@
 
   <div style="margin-top:40px;">
 
+    <!-- Agentic Triage -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Agentic AI · Human-in-the-loop</span>
+            <span class="proj-company">Zscaler</span>
+          </div>
+          <div class="proj-title">Agentic Triage — Slack-to-Jira Agent</div>
+        </div>
+        <div class="proj-year">Built end to end</div>
+      </div>
+      <div class="proj-overview">Add a 🎫 emoji to a bug report in Slack and a Claude agent drafts a complete, de-duplicated Jira ticket, asking the reporter for any missing facts. A person approves every write to Jira.</div>
+      <ul class="proj-points" style="color:var(--muted);font-size:13.5px;line-height:1.8;margin:0 0 6px 18px;"><li>Eval set includes prompt-injection cases — all 24 pass before release</li><li>Idempotent: ten clicks on the same message create exactly one ticket</li><li>Traced in Langfuse; runs in Docker on AWS ECS Fargate</li></ul>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">24/24</div><div class="ps-l">Evals Passed</div></div><div class="ps"><div class="ps-n">58</div><div class="ps-l">Automated Tests</div></div><div class="ps"><div class="ps-n">~2.5¢</div><div class="ps-l">Cost per Run</div></div><div class="ps"><div class="ps-n">10 → 1</div><div class="ps-l">Clicks → Tickets</div></div>
+      </div>
+      <div class="tags"><span class="tag">Claude</span><span class="tag">Python</span><span class="tag">Slack Bolt</span><span class="tag">Jira API</span><span class="tag">Langfuse</span><span class="tag">Docker</span><span class="tag">AWS ECS Fargate</span></div>
+    </div>
+
+    <!-- Meeting-to-Asana -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Agentic AI · Workflow Automation</span>
+            <span class="proj-company">Zscaler</span>
+          </div>
+          <div class="proj-title">Meeting-to-Asana AI Agent</div>
+        </div>
+        <div class="proj-year">Claude skill + MCP</div>
+      </div>
+      <div class="proj-overview">A custom Claude skill reads Google Meet transcripts from a dedicated Google Drive folder and pulls out each action item with assignee, due date and priority, then creates the tasks directly in Asana.</div>
+      <ul class="proj-points" style="color:var(--muted);font-size:13.5px;line-height:1.8;margin:0 0 6px 18px;"><li><b>Scheduled automation:</b> a Claude scheduled task runs daily at a set time and processes every meeting transcript from that day in one batch, with no one needing to start it</li><li><b>Tool integration through MCP:</b> tasks go straight into Asana through the Asana MCP connector, so people who attend many meetings no longer type them up by hand</li><li><b>Rollout:</b> soft launch limited to POD leads, so outputs are checked before a wider rollout</li></ul>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">Daily</div><div class="ps-l">Scheduled Run</div></div><div class="ps"><div class="ps-n">0</div><div class="ps-l">Manual Starts</div></div><div class="ps"><div class="ps-n">3</div><div class="ps-l">Fields per Task</div></div><div class="ps"><div class="ps-n">POD</div><div class="ps-l">Leads Soft Launch</div></div>
+      </div>
+      <div class="tags"><span class="tag">Claude Skills</span><span class="tag">Scheduled Tasks</span><span class="tag">Asana MCP</span><span class="tag">Google Drive</span><span class="tag">Google Meet</span></div>
+    </div>
+
     <!-- Project 1 -->
     <div class="proj-card">
       <div class="proj-header">
@@ -103,6 +143,26 @@
         <div class="ps"><div class="ps-n">3 mo</div><div class="ps-l">Turnaround</div></div>
       </div>
       <div class="tags"><span class="tag">Snowflake</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Informatica</span></div>
+    </div>
+
+    <!-- Messaging Copilot -->
+    <div class="proj-card">
+      <div class="proj-header">
+        <div>
+          <div class="proj-meta-row">
+            <span class="proj-type">Gen AI · RAG + Tool Use</span>
+            <span class="proj-company">VMware</span>
+          </div>
+          <div class="proj-title">Messaging Copilot</div>
+        </div>
+        <div class="proj-year">Azure OpenAI</div>
+      </div>
+      <div class="proj-overview">A copilot for marketers built on GPT-4 via Azure OpenAI. Every answer cites an approved source, and questions with no approved source are routed to the content owner.</div>
+      <ul class="proj-points" style="color:var(--muted);font-size:13.5px;line-height:1.8;margin:0 0 6px 18px;"><li><b>RAG pipeline:</b> Python ingestion with chunking, metadata, approval and expiry dates; embeddings in Pinecone / pgvector; LangChain retrieval</li><li><b>Tool use with human approval:</b> function calling reads CRM and marketing-automation campaign data and creates drafts only — a marketer approves every outbound email, one-pager or campaign draft</li><li><b>Evals and monitoring:</b> a graded answer set (citation, claim match, no expired claims) gates every model or prompt change; expiry filter and approved-claims allow-list as guardrails; usage dashboard and a "report outdated" feedback loop</li></ul>
+      <div class="proj-stats">
+        <div class="ps"><div class="ps-n">100%</div><div class="ps-l">Answers Cited</div></div><div class="ps"><div class="ps-n">100%</div><div class="ps-l">Drafts Human-Approved</div></div><div class="ps"><div class="ps-n">3</div><div class="ps-l">Eval Checks per Change</div></div>
+      </div>
+      <div class="tags"><span class="tag">Azure OpenAI</span><span class="tag">GPT-4</span><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">pgvector</span><span class="tag">Python</span></div>
     </div>
 
     <!-- Project 3 -->
